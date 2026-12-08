@@ -1,19 +1,21 @@
-<?php
-                echo 'Hello php!';
-                ?>
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Batch 11 - Web servers</title>
-    </head>
-    <body>
-        <main>
-            <section id="body">
-                <h1>Hello World</h1>
-                
-            </section>
-        </main>
-    </body>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Batch 11 - Web servers</title>
+</head>
+
+<body>
+    <main>
+        <section id="body">
+            <h1>Hello World</h1>
+            <?php
+            echo '<h2>Hello php!</h2>';
+            ?>
+        </section>
+    </main>
+</body>
+
 </html>
